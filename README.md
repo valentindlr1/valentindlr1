@@ -1,15 +1,19 @@
-<h1 align="center">Hola! Me llamo Valentin</h1>
-<h3 align="center">Soy Desarrollador Web FullStack | Javascript | React | Express</h3>
-<h3 align="center">Y Mobile con Dart | Flutter</h3>
+# Hi, I'm Valentín
 
+Full Stack Web & Mobile Developer from Argentina (UTC-3), with 3+ years building and maintaining products in production. Open to remote work. English C2.
 
-- 📫 Contáctame! **valeherreradelarua@gmail.com**
+## What I work on
 
-<h3 align="left">Búscame:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/valentinhr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="valentinhr" height="30" width="40" /></a>
-</p>
+- **[ArbiTrack](https://arbitrack.com.ar)**: accounting platform for crypto arbitrage traders. Lead developer: web platform, [Flutter app](https://play.google.com/store/apps/details?id=com.arbitrack.ArbiTrack) and trading bots on the Binance API. *(private code)*
+- **[Muebles del Estero](https://mueblesdelestero.com.ar)**: live e-commerce store and admin panel for a handcrafted furniture business, built end to end. *(private code)*
 
-<h3 align="left">Tecnologías:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+## Tech
 
+- **Frontend and mobile:** React, Next.js, Redux, Tailwind CSS, Flutter
+- **Backend:** Node.js, Express, Prisma, Sequelize
+- **Databases:** PostgreSQL, MongoDB
+- **Integrations:** Binance API, OpenAI API, WhatsApp API, Mercado Pago
+
+## Contact
+
+[Email](mailto:valeherreradelarua@gmail.com) | [LinkedIn](https://www.linkedin.com/in/valentinhr/)
